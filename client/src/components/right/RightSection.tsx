@@ -1,12 +1,11 @@
 import React from "react";
 import WelcomeCard from "./WelcomeCard";
-import ProjectCards from "./ProjectCards";
 
 const RightSection: React.FC = () => {
     return (
         <div className="lg:w-2/3 flex flex-col gap-6">
             <WelcomeCard />
-            <ProjectCards />
+            {/* <ProjectCards /> */}
 
             {/* Bottom Accent Line */}
             <div className="flex justify-center mt-4">
