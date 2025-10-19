@@ -1,11 +1,12 @@
 import React from 'react';
 import { Download } from 'lucide-react';
+import resume from '../../assets/pdf/pawan_kumar.pdf';
 
 const DownloadResume: React.FC = () => {
     return (
         <div className="w-full mt-6">
             <a
-                href="https://drive.google.com/file/d/1ZVo4A-2DLMyuDoDpRRjRxCzBAV-rfHkS/view?usp=drivesdk" // file inside public folder
+                href={resume}
                 download
                 className="group relative w-full flex items-center justify-center gap-3 px-6 py-3.5
                 bg-gradient-to-r from-blue-500/20 to-purple-500/20
