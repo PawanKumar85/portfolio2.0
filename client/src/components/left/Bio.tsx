@@ -15,7 +15,7 @@ const Bio: React.FC<BioProps> = ({ text, profileData }) => {
   return (
     <div className="w-full">
       {/* Bio text */}
-      <div className="text-center mb-6">
+      <div className="text-center mb-5">
         <p className="text-blue-100/80 text-sm leading-relaxed">
           {text}
         </p>

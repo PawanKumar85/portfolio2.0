@@ -8,18 +8,18 @@ interface SocialMediaProps {
 
 const SocialMedia: React.FC<SocialMediaProps> = ({ githubUsername }) => {
   return (
-    <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5 shadow-xl w-full max-w-xs sm:max-w-sm mx-auto">
-      <h3 className="text-white font-semibold mb-4 text-center text-lg tracking-wide">
+    <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-3 shadow-md w-full max-w-xs sm:max-w-xs mx-auto">
+      <h3 className="text-white font-semibold mb-3 text-center text-base tracking-wide">
         Social Handles
       </h3>
 
-      <div className="flex justify-center gap-6 text-2xl">
+      <div className="flex justify-center gap-4 text-xl">
         {/* LinkedIn */}
         <a
           href="https://www.linkedin.com/in/pawankr85/"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-blue-400 hover:text-blue-300 hover:scale-110 transition-all duration-300"
+          className="text-blue-400 hover:text-blue-300 hover:scale-105 transition-all duration-300"
           aria-label="LinkedIn"
         >
           <FaLinkedin />
@@ -30,7 +30,7 @@ const SocialMedia: React.FC<SocialMediaProps> = ({ githubUsername }) => {
           href={`https://github.com/${githubUsername}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-gray-300 hover:text-white hover:scale-110 transition-all duration-300"
+          className="text-gray-300 hover:text-white hover:scale-105 transition-all duration-300"
           aria-label="GitHub"
         >
           <FaGithub />
@@ -41,7 +41,7 @@ const SocialMedia: React.FC<SocialMediaProps> = ({ githubUsername }) => {
           href="https://instagram.com/pawan630703"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-pink-400 hover:text-pink-300 hover:scale-110 transition-all duration-300"
+          className="text-pink-400 hover:text-pink-300 hover:scale-105 transition-all duration-300"
           aria-label="Instagram"
         >
           <FaInstagram />
@@ -52,7 +52,7 @@ const SocialMedia: React.FC<SocialMediaProps> = ({ githubUsername }) => {
           href="https://www.geeksforgeeks.org/user/pawan_kumar85440/"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-green-400 hover:text-green-300 hover:scale-110 transition-all duration-300"
+          className="text-green-400 hover:text-green-300 hover:scale-105 transition-all duration-300"
           aria-label="GeeksForGeeks"
         >
           <SiGeeksforgeeks />
@@ -63,7 +63,7 @@ const SocialMedia: React.FC<SocialMediaProps> = ({ githubUsername }) => {
           href="https://leetcode.com/u/Pawan83033/"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-yellow-400 hover:text-yellow-300 hover:scale-110 transition-all duration-300"
+          className="text-yellow-400 hover:text-yellow-300 hover:scale-105 transition-all duration-300"
           aria-label="LeetCode"
         >
           <SiLeetcode />

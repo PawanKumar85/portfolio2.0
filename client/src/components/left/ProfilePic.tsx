@@ -11,7 +11,7 @@ interface ProfilePicProps {
 const ProfilePic: React.FC<ProfilePicProps> = ({ imageUrl, linkedInUrl, loading = false }) => {
   if (loading) {
     return (
-      <div className="relative mb-6">
+      <div className="relative mb-5">
         <div className="w-36 h-36 mx-auto rounded-full bg-white/5 backdrop-blur-xl border border-white/10 animate-pulse"></div>
         <div className="h-4 bg-white/5 rounded w-32 mx-auto mt-4 animate-pulse"></div>
       </div>
