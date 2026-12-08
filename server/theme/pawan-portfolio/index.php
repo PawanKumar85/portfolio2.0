@@ -7,6 +7,7 @@
 <meta property="og:title" content="Pawan Kumar — Software Engineer">
 <meta property="og:description" content="Pawan Kumar builds AI systems, streaming infrastructure, observability platforms, and intelligent developer tools.">
 <meta name="theme-color" content="#07080A">
+<link rel="icon" type="image/svg+xml" href="<?php echo $pp_assets; ?>/favicon.svg">
 <?php wp_head(); ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
